@@ -7,7 +7,7 @@
 | WP1 | Project proposal (first version) | Burak (proposer), team | TBD | TBD | Done | Proposal form |
 | WP2 | Literature and technology review | Azra, Ceren, Burak | 2026-11-13 | 2026-11-15 | Done | docs/ on main |
 | WP3 | Product vision and scope | Karya | 2026-11-29 | 2026-11-29 | Done | docs/ on main |
-| WP4 | Proposal form update (v3) | Ceren (team input) | 2026-12-12 | 2026-12-13 | Done | Word file |
+| WP4 | Proposal form update (v3) | Ceren, Burak | 2026-12-12 | 2026-12-13 | Done | Word file |
 | WP5 | Project Plan wiki page | Ceren | 2026-12-12 | 2026-12-13 | Done | GitHub Wiki |
 
 ### Setup and early prototypes
