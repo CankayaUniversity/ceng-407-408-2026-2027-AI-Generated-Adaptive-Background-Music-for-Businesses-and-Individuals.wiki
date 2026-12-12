@@ -51,7 +51,7 @@ gantt
     section Documents
     WP2 Literature and technology review (Azra, Ceren, Burak) :done, 2026-11-13, 3d
     WP3 Product vision and scope (Karya) :done, 2026-11-29, 1d
-    WP4 Proposal form update (v3) (Ceren (team input)) :done, 2026-12-12, 2d
+    WP4 Proposal form update (v3) (Ceren, Burak) :done, 2026-12-12, 2d
     WP5 Project Plan wiki page (Ceren) :done, 2026-12-12, 2d
     section Setup
     WP6 Repository project rules and infrastructure files (Burak) :done, 2026-11-12, 3d
