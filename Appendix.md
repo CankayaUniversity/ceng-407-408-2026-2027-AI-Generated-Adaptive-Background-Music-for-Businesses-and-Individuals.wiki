@@ -49,7 +49,7 @@
 | --- | --- |
 | DeepSeek and ElevenLabs need a network connection | Network errors are handled; an unreachable or busy music service is a separate error case |
 | The language model can answer slowly or in a wrong format | A time limit is set for each request; the answer is checked and asked for one more time |
-| Music generation has a cost and takes time | Song length is limited; background jobs are prepared for long work; a monthly budget limit is planned |
+| Music generation has a cost and takes time | Song length is limited; background song making and a monthly budget limit are written but not yet connected |
 | Large or unsuitable photos | Only JPEG, PNG and WEBP up to 10 MB are accepted; very large images are refused |
 | Terms of the music provider | Public sign-up will stay closed until the music service is changed or written permission is received |
 | A local model depends on GPU memory | The current version does not require a local model |
@@ -68,7 +68,7 @@
 **Growth in use**
 
 - The design separates the web app, the server, the background worker, the database and file storage.
-- Background job queues are ready for long work such as music generation; music jobs are not connected yet.
+- A background job for making songs is written; the application does not request songs from it yet.
 - Public routes have request limits.
 - The language model and music services are behind separate interfaces and can be replaced.
 - Service keys are stored encrypted, and the encryption key can be changed.
@@ -81,7 +81,7 @@ The Project Proposal Form identified **(a) economic** and **(e) ethical and lega
 
 | Constraint | Identified | Steps taken or planned |
 | --- | --- | --- |
-| a. Economic | Proposal: API fees and GPU cost per minute of music. Added later: paid credits are covered by the student team | Open-source tools; limited song length; request limits; daily song limit and monthly budget planned |
+| a. Economic | Proposal: API fees and GPU cost per minute of music. Added later: paid credits are covered by the student team | Open-source tools; limited song length; request limits; monthly budget control written but not yet connected; daily song limit planned |
 | b. Environment and sustainability | Software-only project. Proposal relates it to UN Goals 8 and 9 | No new hardware is produced; photos are made smaller before processing |
 | c. Manufacturability | Not applicable | No hardware is manufactured or procured |
 | d. Health and safety | Added later: the interface must be easy and accessible | Short three-step screens; accessibility check to WCAG 2.2 AA planned |
@@ -92,7 +92,7 @@ The Project Proposal Form identified **(a) economic** and **(e) ethical and lega
 
 | Member | Role | Completed tasks and deliverables |
 | --- | --- | --- |
-| Azra Teköz | Music generation | Music generation and storage in the demo; ElevenLabs client and song planning in the current code; Literature & Technology Review; Software Architecture and Design report |
+| Azra Teköz | Music generation | Music generation and storage in the demo; ElevenLabs client, song planning, background song making, AI settings and monthly budget in the current code; Literature & Technology Review; Software Architecture and Design report |
 | Beren Kıvraksal | Music player | Bottom music player in the demo |
 | Burak Tanrıverdi | Infrastructure and backend | Project proposal (proposer); repository setup; backend prototype; demo page with webcam capture; API base and project structure; design integration; Literature & Technology Review; Software Architecture and Design report; proposal version 3 |
 | Ceren Candemir | Venue photo, mood and automatic mode | Prompt planning in the demo; mood analysis, photo cleaning, camera features, mood result and automatic mode in the current code; Literature & Technology Review; proposal version 3; Project Plan wiki page |
