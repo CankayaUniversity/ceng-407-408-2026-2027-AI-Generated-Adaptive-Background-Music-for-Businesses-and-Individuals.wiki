@@ -10,7 +10,7 @@
 | WP4 | Proposal form update (v3) | Ceren, Burak | 2026-12-12 | 2026-12-13 | Done | Word file |
 | WP5 | Project Plan wiki page | Ceren | 2026-12-12 | 2026-12-13 | Done | GitHub Wiki |
 | WP6 | System architecture and design decisions | Azra, Burak | TBD | 2026-12-13 | Done |  |
-| WP7 | Project report appendix | TBD | TBD | 2026-12-25 | Planned |  |
+| WP7 | Project report appendix | Ceren | 2026-12-24 | 2026-12-24 | Done | GitHub Wiki |
 | WP8 | CENG 407 final report submission | TBD | TBD | 2026-12-25 | Planned |  |
 | WP9 | CENG 407 presentation (proof of concept demo) | TBD | TBD | 2026-12-28 | Planned |  |
 
@@ -32,15 +32,26 @@
 | WP16 | Music generation and storage | Azra | 2026-12-04 | 2026-12-04 | Done | demo |
 | WP17 | Bottom music player | Beren | 2026-12-08 | 2026-12-08 | Done | demo |
 | WP18 | Generate button for each planned song | Burak | 2026-12-08 | 2026-12-08 | Done | demo |
-| WP19 | Photo upload | TBD | TBD | TBD | Planned | demo |
-| WP20 | Demo testing, fixes and merge to main | TBD | TBD | TBD | Planned | demo |
+| WP19 | Photo upload | TBD | TBD | TBD | Replaced by WP27 | demo |
+| WP20 | Demo testing, fixes and merge to main | TBD | TBD | TBD | Replaced by the new application on main | demo |
+
+### New application on main
+
+| ID | Work package | Member | Start | End | Status | Where |
+| --- | --- | --- | --- | --- | --- | --- |
+| WP25 | New project structure, design integration and API base | Burak | 2026-12-23 | 2026-12-24 | Done | main |
+| WP26 | Web screens and music player (with sample data) | Karya | 2026-12-23 | 2026-12-24 | Done | main |
+| WP27 | Venue photo and mood | Ceren | 2026-12-24 | TBD | In progress | main |
+| WP28 | Automatic mode | Ceren | 2026-12-24 | TBD | In progress | main |
+| WP29 | Music service client and song planning | Azra | 2026-12-24 | TBD | In progress | main |
+| WP30 | Connect sign-in and AI settings to the features | Burak | TBD | TBD | Planned | main |
 
 ### CENG 408 full application
 
 | ID | Work package | Member | Start | End | Status | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| WP21 | Full web application (backend, storage, UI, accounts, plans, admin) | TBD | TBD | TBD | Planned |  |
-| WP22 | Adaptive features (mood tuning, larger playlists, auto adaptation) | TBD | TBD | TBD | Planned |  |
+| WP21 | Full web application (backend, storage, UI, accounts, plans, admin) | All members | 2026-12-23 | TBD | In progress | main |
+| WP22 | Adaptive features (mood tuning, larger playlists, auto adaptation) | All members | 2026-12-23 | TBD | In progress | main |
 | WP23 | Testing, deployment and customer survey | TBD | TBD | TBD | Planned |  |
 | WP24 | CENG 408 final report and presentation | All members | TBD | TBD | Planned |  |
 
@@ -57,7 +68,7 @@ gantt
     WP4 Proposal form update (v3) (Ceren, Burak) :done, 2026-12-12, 2d
     WP5 Project Plan wiki page (Ceren) :done, 2026-12-12, 2d
     WP6 System architecture and design decisions (Azra, Burak) :done, milestone, 2026-12-13, 0d
-    WP7 Project report appendix (TBD) :milestone, 2026-12-25, 0d
+    WP7 Project report appendix (Ceren) :done, 2026-12-24, 1d
     WP8 CENG 407 final report submission (TBD) :milestone, 2026-12-25, 0d
     WP9 CENG 407 presentation and demo (TBD) :milestone, 2026-12-28, 0d
     section Setup
@@ -71,4 +82,10 @@ gantt
     WP16 Music generation and storage (Azra) :done, 2026-12-04, 1d
     WP17 Bottom music player (Beren) :done, 2026-12-08, 1d
     WP18 Generate button for each planned song (Burak) :done, 2026-12-08, 1d
+    section New application
+    WP25 Project structure design and API base (Burak) :done, 2026-12-23, 2d
+    WP26 Web screens and music player (Karya) :done, 2026-12-23, 2d
+    WP27 Venue photo and mood (Ceren) :active, 2026-12-24, 2d
+    WP28 Automatic mode (Ceren) :active, 2026-12-24, 2d
+    WP29 Music client and song planning (Azra) :active, 2026-12-24, 2d
 ```
