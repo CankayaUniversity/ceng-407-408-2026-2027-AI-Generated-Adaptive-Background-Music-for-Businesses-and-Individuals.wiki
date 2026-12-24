@@ -11,7 +11,7 @@
 | WP5 | Project Plan wiki page | Ceren | 2026-12-12 | 2026-12-13 | Done | GitHub Wiki |
 | WP6 | System architecture and design decisions | Azra, Burak | TBD | 2026-12-13 | Done | docs/ on main |
 | WP7 | Project report appendix | Ceren | 2026-12-24 | 2026-12-24 | Done | GitHub Wiki |
-| WP8 | CENG 407 final report submission | TBD | TBD | 2026-12-25 | Planned |  |
+| WP8 | CENG 407 final report submission | Ceren | 2026-12-24 | 2026-12-25 | Done | docs/ on main |
 | WP9 | CENG 407 presentation (proof of concept demo) | TBD | TBD | 2026-12-28 | Planned |  |
 
 ### Setup and early prototypes
