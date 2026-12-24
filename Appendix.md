@@ -47,11 +47,11 @@
 
 | Limitation | How it was considered |
 | --- | --- |
-| DeepSeek and ElevenLabs need a network connection | Errors are reported to the user; an unreachable or busy music service is a separate error case |
+| DeepSeek and ElevenLabs need a network connection | Network errors are handled; an unreachable or busy music service is a separate error case |
 | The language model can answer slowly or in a wrong format | A time limit is set for each request; the answer is checked and asked for one more time |
 | Music generation has a cost and takes time | Song length is limited; background jobs are prepared for long work; a monthly budget limit is planned |
 | Large or unsuitable photos | Only JPEG, PNG and WEBP up to 10 MB are accepted; very large images are refused |
-| Terms of the music provider | Public sign-up stays closed until the music service is changed or written permission is received |
+| Terms of the music provider | Public sign-up will stay closed until the music service is changed or written permission is received |
 | A local model depends on GPU memory | The current version does not require a local model |
 
 ## 5. Addressing Future Requirements (PÇ3)
