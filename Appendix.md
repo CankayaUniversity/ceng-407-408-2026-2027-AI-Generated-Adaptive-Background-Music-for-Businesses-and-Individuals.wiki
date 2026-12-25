@@ -44,6 +44,6 @@ Beren Kıvraksal: Music player, song queue and playback controls, song search, b
 
 Burak Tanrıverdi: Project proposal, project structure and server base, accounts, playlists, notifications, reports, admin area, connection of the web application to the server
 
-Ceren Candemir: Photo and mood analysis, camera features, automatic mode, prompt planning of the demo
+Ceren Candemir: Photo and mood analysis, camera features, automatic mode, prompt planning
 
 Karya Altundal: Web interface and design, profile, start page and other screens, mood analysis and prompt planning
