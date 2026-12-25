@@ -16,13 +16,13 @@ We learned to find the mood of a place from one photo with the DeepSeek vision-l
 
 ## 3. Changes to Proposed Techniques, Resources, and Tools (PÇ4)
 
-The proposal named ElevenLabs Music or ACE-Step for music generation. We chose ElevenLabs because it needs no local GPU, so PyTorch and CUDA are not needed now. DeepSeek, FastAPI, Next.js and React are used as proposed. Pillow and the browser handle the photos in place of OpenCV, and the music service returns ready MP3 files, so FFmpeg is no longer needed. We added PostgreSQL, Procrastinate, SeaweedFS, Caddy and Docker Compose to store data, make songs in the background and run the system in the same way everywhere.
+The proposal named ElevenLabs Music or ACE-Step for music generation. We chose ElevenLabs because it needs no local GPU, so PyTorch and CUDA are not needed now. DeepSeek, FastAPI, Next.js and React are used as proposed. Pillow and the browser replaced OpenCV for the photos, and FFmpeg is not needed because the music service returns ready MP3 files. We added PostgreSQL, Procrastinate, SeaweedFS, Caddy and Docker Compose to store data, make songs in the background and run the system in the same way everywhere.
 
 ## 4. Limitations of Techniques, Resources, and Tools (PÇ4)
 
 Music generation takes time and costs money. For this reason, songs are made in the background, last from 30 seconds to 5 minutes, and are limited by a daily song limit for each person and a monthly budget. DeepSeek and ElevenLabs need a network connection and can answer slowly or fail, so requests have time limits and errors are handled. Only JPEG, PNG and WEBP photos up to 10 MB are accepted.
 
-The terms of the music provider also set limits, so people join with an invitation. The application works from start to end with DeepSeek and ElevenLabs within these limits.
+The application works from start to end with DeepSeek and ElevenLabs. We also took the terms of the music provider into account, so sign-up is by invitation.
 
 ## 5. Addressing Future Requirements (PÇ3)
 
@@ -40,10 +40,10 @@ The other constraints were considered during the project. For sustainability (b)
 
 Azra Teköz: Music generation with ElevenLabs, song planning, background song making, song limits and monthly budget, Literature & Technology Review, Software Architecture and Design report
 
-Beren Kıvraksal: Music player, song queue and playback controls, song search, bottom music player of the demo
+Beren Kıvraksal: Music player, song queue and playback controls, song search, bottom music player
 
-Burak Tanrıverdi: Project proposal, project structure and server base, accounts, playlists, notifications, reports, admin area, connection of the web application to the server, Literature & Technology Review, Software Architecture and Design report
+Burak Tanrıverdi: Project proposal, project structure and server base, accounts, playlists, notifications, reports, admin area, connection of the web application to the server
 
-Ceren Candemir: Photo and mood analysis, camera features, automatic mode, prompt planning of the demo, Literature & Technology Review, Project Plan and Appendix wiki pages, CENG 407 final report
+Ceren Candemir: Photo and mood analysis, camera features, automatic mode, prompt planning of the demo, Literature & Technology Review, Project Plan and Appendix wiki pages
 
-Karya Altundal: Web interface and design, profile, start page and other screens, mood analysis and prompt planning of the demo, Product Vision and Scope report
+Karya Altundal: Web interface and design, profile, start page and other screens, mood analysis and prompt planning
