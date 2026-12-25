@@ -12,7 +12,7 @@
 | WP6 | System architecture and design decisions | Azra, Burak | TBD | 2026-12-13 | Done | docs/ on main |
 | WP7 | Project report appendix | Ceren | 2026-12-24 | 2026-12-25 | Done | GitHub Wiki |
 | WP8 | CENG 407 final report submission | Ceren | 2026-12-24 | 2026-12-25 | Done | Google Docs |
-| WP9 | CENG 407 presentation (proof of concept demo) | TBD | TBD | 2026-12-28 | Planned |  |
+| WP9 | CENG 407 presentation (proof of concept demo) | All members | TBD | 2026-12-28 | Planned |  |
 
 ### Setup and early prototypes
 
@@ -73,7 +73,7 @@ gantt
     WP6 System architecture and design decisions (Azra, Burak) :done, milestone, 2026-12-13, 0d
     WP7 Project report appendix (Ceren) :done, 2026-12-24, 2d
     WP8 CENG 407 final report submission (Ceren) :done, milestone, 2026-12-25, 0d
-    WP9 CENG 407 presentation and demo (TBD) :milestone, 2026-12-28, 0d
+    WP9 CENG 407 presentation and demo (All members) :milestone, 2026-12-28, 0d
     section Setup
     WP10 Repository project rules and infrastructure files (Burak) :done, 2026-11-12, 3d
     WP11 Backend API prototype (mood prompts music) (Burak) :done, 2026-11-14, 1d
