@@ -10,8 +10,8 @@
 | WP4 | Proposal form update (v3) | Ceren, Burak | 2026-12-12 | 2026-12-13 | Done | Word file |
 | WP5 | Project Plan wiki page | Ceren | 2026-12-12 | 2026-12-13 | Done | GitHub Wiki |
 | WP6 | System architecture and design decisions | Azra, Burak | TBD | 2026-12-13 | Done | docs/ on main |
-| WP7 | Project report appendix | Ceren | 2026-12-24 | 2026-12-24 | Done | GitHub Wiki |
-| WP8 | CENG 407 final report submission | Ceren | 2026-12-24 | 2026-12-25 | Done | docs/ on main |
+| WP7 | Project report appendix | Ceren | 2026-12-24 | 2026-12-25 | Done | GitHub Wiki |
+| WP8 | CENG 407 final report submission | Ceren | 2026-12-24 | 2026-12-25 | In progress | Google Docs |
 | WP9 | CENG 407 presentation (proof of concept demo) | TBD | TBD | 2026-12-28 | Planned |  |
 
 ### Setup and early prototypes
@@ -40,11 +40,14 @@
 | ID | Work package | Member | Start | End | Status | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | WP25 | New project structure, design integration and API base | Burak | 2026-12-23 | 2026-12-24 | Done | main |
-| WP26 | Web screens and music player (with sample data) | Karya | 2026-12-23 | 2026-12-24 | Done | main |
-| WP27 | Venue photo and mood | Ceren | 2026-12-24 | TBD | In progress | main |
-| WP28 | Automatic mode | Ceren | 2026-12-24 | TBD | In progress | main |
-| WP29 | Music client, song planning, background song making and AI settings | Azra | 2026-12-24 | TBD | In progress | main |
-| WP30 | Connect sign-in and AI settings to the features | Burak | TBD | TBD | Planned | main |
+| WP26 | Web screens and music player | Karya | 2026-12-23 | 2026-12-24 | Done | main |
+| WP27 | Venue photo and mood | Ceren | 2026-12-24 | 2026-12-24 | Done | main |
+| WP28 | Automatic mode | Ceren | 2026-12-24 | 2026-12-24 | Done | main |
+| WP29 | Music client, song planning, background song making and AI settings | Azra | 2026-12-24 | 2026-12-25 | Done | main |
+| WP30 | Connect sign-in and AI settings to the features | Burak | 2026-12-24 | 2026-12-25 | Done | main |
+| WP31 | Accounts, playlists, search, notifications, reports and admin area | Burak | 2026-12-24 | 2026-12-25 | Done | main |
+| WP32 | Onboarding layout, page titles and cookie choices | Burak | 2026-12-25 | 2026-12-25 | Done | main |
+| WP33 | First try of the new application with the real AI services | TBD | TBD | TBD | Planned | main |
 
 ### CENG 408 full application
 
@@ -68,8 +71,8 @@ gantt
     WP4 Proposal form update (v3) (Ceren, Burak) :done, 2026-12-12, 2d
     WP5 Project Plan wiki page (Ceren) :done, 2026-12-12, 2d
     WP6 System architecture and design decisions (Azra, Burak) :done, milestone, 2026-12-13, 0d
-    WP7 Project report appendix (Ceren) :done, 2026-12-24, 1d
-    WP8 CENG 407 final report submission (TBD) :milestone, 2026-12-25, 0d
+    WP7 Project report appendix (Ceren) :done, 2026-12-24, 2d
+    WP8 CENG 407 final report submission (Ceren) :milestone, 2026-12-25, 0d
     WP9 CENG 407 presentation and demo (TBD) :milestone, 2026-12-28, 0d
     section Setup
     WP10 Repository project rules and infrastructure files (Burak) :done, 2026-11-12, 3d
@@ -85,7 +88,10 @@ gantt
     section New application
     WP25 Project structure design and API base (Burak) :done, 2026-12-23, 2d
     WP26 Web screens and music player (Karya) :done, 2026-12-23, 2d
-    WP27 Venue photo and mood (Ceren) :active, 2026-12-24, 2d
-    WP28 Automatic mode (Ceren) :active, 2026-12-24, 2d
-    WP29 Music client, song making and AI settings (Azra) :active, 2026-12-24, 2d
+    WP27 Venue photo and mood (Ceren) :done, 2026-12-24, 1d
+    WP28 Automatic mode (Ceren) :done, 2026-12-24, 1d
+    WP29 Music client, song making and AI settings (Azra) :done, 2026-12-24, 2d
+    WP30 Connect sign-in and AI settings (Burak) :done, 2026-12-24, 2d
+    WP31 Accounts, playlists, search, reports and admin area (Burak) :done, 2026-12-24, 2d
+    WP32 Onboarding layout and cookie choices (Burak) :done, 2026-12-25, 1d
 ```
