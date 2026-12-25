@@ -38,7 +38,7 @@ The other constraints were considered during the project. For sustainability (b)
 
 ## 7. Individual Team Member Contributions (PÇ8)
 
-Azra Teköz: Music generation with ElevenLabs, song planning, background song making, song limits and monthly budget, Literature & Technology Review, Software Architecture and Design report
+Azra Teköz: Music generation with ElevenLabs, song planning, background song making, song limits and monthly budget
 
 Beren Kıvraksal: Music player, song queue and playback controls, song search, bottom music player
 
