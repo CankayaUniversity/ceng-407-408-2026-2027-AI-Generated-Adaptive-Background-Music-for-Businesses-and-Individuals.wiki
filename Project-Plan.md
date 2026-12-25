@@ -72,7 +72,7 @@ gantt
     WP5 Project Plan wiki page (Ceren) :done, 2026-12-12, 2d
     WP6 System architecture and design decisions (Azra, Burak) :done, milestone, 2026-12-13, 0d
     WP7 Project report appendix (Ceren) :done, 2026-12-24, 2d
-    WP8 CENG 407 final report submission (Ceren) :milestone, 2026-12-25, 0d
+    WP8 CENG 407 final report submission (Ceren) :done, milestone, 2026-12-25, 0d
     WP9 CENG 407 presentation and demo (TBD) :milestone, 2026-12-28, 0d
     section Setup
     WP10 Repository project rules and infrastructure files (Burak) :done, 2026-11-12, 3d
