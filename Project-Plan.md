@@ -47,7 +47,7 @@
 | WP30 | Connect sign-in and AI settings to the features | Burak | 2026-12-24 | 2026-12-25 | Done | main |
 | WP31 | Accounts, playlists, search, notifications, reports and admin area | Burak | 2026-12-24 | 2026-12-25 | Done | main |
 | WP32 | Onboarding layout, page titles and cookie choices | Burak | 2026-12-25 | 2026-12-25 | Done | main |
-| WP33 | First try of the new application with the real AI services | TBD | TBD | TBD | Planned | main |
+| WP33 | Test of the application with the real AI services | All members | 2026-12-25 | 2026-12-25 | Done | main |
 
 ### CENG 408 full application
 
@@ -94,4 +94,5 @@ gantt
     WP30 Connect sign-in and AI settings (Burak) :done, 2026-12-24, 2d
     WP31 Accounts, playlists, search, reports and admin area (Burak) :done, 2026-12-24, 2d
     WP32 Onboarding layout and cookie choices (Burak) :done, 2026-12-25, 1d
+    WP33 Test with the real AI services (All members) :done, 2026-12-25, 1d
 ```
